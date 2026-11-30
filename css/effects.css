@@ -1,0 +1,6 @@
+/*
+    © Leon Motovskikh, 2017–∞
+    leon@motovskikh.ru
+*/
+
+.slider{max-height:1000px;overflow-y:hidden;transition:max-height .63s}.slidedUp{max-height:0;transition:max-height .33s cubic-bezier(0,1,0,1)}.fader{opacity:1;transition:opacity .2s,visibility .2s}.fadedOut{opacity:0;visibility:hidden}.hidden{display:none}

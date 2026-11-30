@@ -1,0 +1,348 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html prefix="og: http://ogp.me/ns#" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta property="og:type" content="website" />
+
+  
+  <script src="libs/raphael.min.js" type="text/javascript"></script>
+<script src="libs/panzoom.min.js" type="text/javascript"></script>
+<script src="libs/html2canvas.min.js" type="text/javascript"></script>
+<link href="fonts/golos.css" rel="stylesheet"/>
+<link href="css/map.css?189d0ba46ab82220b7d9abe7ef9279c1" rel="stylesheet" type="text/css"/>
+<link href="css/effects.css?1e792d54cce70fe20655f928a7a251de" rel="stylesheet" type="text/css"/>
+<link href="css/share.css?1741bb3f76a9457ba15d19951bbbedce" rel="stylesheet" type="text/css"/>
+<link href="css/map_mp.css?cde135f91112bcb9f5afd336d6d80453" rel="stylesheet" type="text/css"/>
+<link href="css/achievements.css?b76800acab4607f68d10b2aa2ada2526" rel="stylesheet" type="text/css"/>
+<link href="libs/microns/microns.min.css?1b9b377017050e81bd576e2202d076b0" rel="stylesheet" type="text/css"/>
+<link rel="apple-touch-icon" sizes="180x180" href="img/tests/favicon/apple-touch-icon.png"/>
+<link rel="icon" type="image/png" sizes="32x32" href="img/tests/favicon/favicon-32x32.png"/>
+<link rel="icon" type="image/png" sizes="16x16" href="img/tests/favicon/favicon-16x16.png"/>
+<link rel="manifest" href="img/tests/favicon/site.webmanifest"/>
+<link rel="mask-icon" href="img/tests/favicon/safari-pinned-tab.svg" color="#5bbad5"/>
+<link rel="shortcut icon" href="img/tests/favicon/favicon.ico"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="msapplication-TileColor" content="#da532c"/>
+<meta name="msapplication-config" content="img/tests/favicon/browserconfig.xml"/>
+<meta name="theme-color" content="#ffffff"/>
+<title>Как хорошо вы знаете Россию?</title>
+<meta property="og:description" content="Тест на знание субъектов Российской Федерации."/>
+<meta property="og:title" content="Как хорошо вы знаете Россию?"/>
+<meta property="og:image" content="https://motovskikh.ru/img/tests/russia.png"/>
+<meta property="og:url" content="https://motovskikh.ru/russia/"/>
+<link rel="canonical" href="https://motovskikh.ru/russia/"/>
+<meta name="Description" content="Тест на знание субъектов Российской Федерации."/>
+<meta id="mapName" content="russia"/>
+<meta id="language" content="ru" data-of=" из "/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+
+
+
+<link href="css/tests/canvas.css?s1795876733" rel="stylesheet" type="text/css"/>
+
+<link href="css/tests/physical_regions.css?s1795876733" rel="stylesheet" type="text/css"/>
+
+</head>
+
+<body>
+
+<div class="top">
+  <div class="sp fader fadedOut" id="mpCallFriends" data-play=" Сыграть онлайн">
+    <div class="topper bright">Играть онлайн</div>
+  </div>
+  <div class="topper sp fader fadedOut" id="tiredButton" data-tired="Мне хватит">Мне хватит</div>
+  <div class="topper mp holdable hidden fader fadedOut" id="mpTiredButton"><span data-solo="Победа за мной" data-give="Сдаюсь">Сдаюсь</span>
+    <div class="progress"></div>
+  </div><a class="sp" href="https://motovskikh.ru/tests/">
+    <div class="topper rounded">Еще тесты</div></a><a class="mp hidden" href="https://motovskikh.ru/tests/lobby/">
+    <div class="topper">Онлайн-лобби</div></a>
+  <div class="topper m cog hidden" id="buttonSettings" title="Настройки"><span class="mu mu-cog"></span></div>
+  <div class="topper m heart" title="❤❤❤"><span class="mu mu-heart"></span></div>
+  <a id="languageButtonA" href="https://motovskikh.ru/en/russia/">
+    <div class="topper" title="In English">En</div></a>
+  
+  <div class="topper vol m" data-true="Звук включен" data-false="Звук выключен"><span class="mu mu-vol-high"></span></div><a href="https://motovskikh.ru/">
+    <div class="topper m"><span class="mu mu-cancel" title="На главную"></span></div></a>
+</div>
+<div class="content">
+  <div class="menu">
+    <div class="slider slidedUp" id="panelSharer">
+      <div class="panel sharer">
+        <h3>Для вас старались</h3>
+        <ul id="creditsList">
+          <li><span>Режиссер: <a href="https://motovskikh.ru/">Леонид Мотовских</a></span></li>
+          <li><span>Художник: <a href="https://music.yandex.ru/artist/18320742">Лев Мотовских</a></span></li>
+          <li><span>Старший брат: Евгений Мотовских</span></li>
+        </ul>
+        <h3>Если тесты понравились — попробуй</h3>
+        <ul>
+          <li><span class="nets"><span class="share">Поделиться с друзьями</span><a class="share vk" href="https://vk.com/share.php?description=%d0%9a%d0%b0%d0%ba%20%d1%85%d0%be%d1%80%d0%be%d1%88%d0%be%20%d0%b2%d1%8b%c2%a0%d0%b7%d0%bd%d0%b0%d0%b5%d1%82%d0%b5%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d1%8e%3f&amp;image=https%3a%2f%2fmotovskikh.ru%2fimg%2ftests%2frussia.png&amp;title=%d0%a2%d0%b5%d1%81%d1%82%20%d0%bd%d0%b0%c2%a0%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d0%b5%20%d1%81%d1%83%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%be%d0%b9%20%d0%a4%d0%b5%d0%b4%d0%b5%d1%80%d0%b0%d1%86%d0%b8%d0%b8.&amp;url=https://motovskikh.ru/russia/&amp;noparse=true" onclick="window.open(this.href, this.title, 'toolbar=0, status=0, width=548, height=325'); return false" target="_parent"><i class="share-icon"></i></a><a class="share fb" href="https://www.facebook.com/sharer.php?s=100&amp;p[images][0]=https%3a%2f%2fmotovskikh.ru%2fimg%2ftests%2frussia.png&amp;p[summary]=%d0%a2%d0%b5%d1%81%d1%82%20%d0%bd%d0%b0%c2%a0%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d0%b5%20%d1%81%d1%83%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%be%d0%b9%20%d0%a4%d0%b5%d0%b4%d0%b5%d1%80%d0%b0%d1%86%d0%b8%d0%b8.&amp;p[title]=%d0%9a%d0%b0%d0%ba%20%d1%85%d0%be%d1%80%d0%be%d1%88%d0%be%20%d0%b2%d1%8b%c2%a0%d0%b7%d0%bd%d0%b0%d0%b5%d1%82%d0%b5%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d1%8e%3f&amp;p[url]=https://motovskikh.ru/russia/" onclick="window.open(this.href, this.title, 'toolbar=0, status=0, width=548, height=325'); return false" target="_parent"><i class="share-icon"></i></a><a class="share tg" href="https://telegram.me/share/url?text=%d0%a2%d0%b5%d1%81%d1%82%20%d0%bd%d0%b0%c2%a0%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d0%b5%20%d1%81%d1%83%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%be%d0%b9%20%d0%a4%d0%b5%d0%b4%d0%b5%d1%80%d0%b0%d1%86%d0%b8%d0%b8.&amp;url=https://motovskikh.ru/russia/" onclick="window.open(this.href, this.title, 'toolbar=0, status=0, width=548, height=325'); return false" target="_parent"><i class="share-icon"></i></a><a class="share tw" href="https://twitter.com/share?text=%d0%a2%d0%b5%d1%81%d1%82%20%d0%bd%d0%b0%c2%a0%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d0%b5%20%d1%81%d1%83%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%be%d0%b9%20%d0%a4%d0%b5%d0%b4%d0%b5%d1%80%d0%b0%d1%86%d0%b8%d0%b8.&amp;url=https://motovskikh.ru/russia/" onclick="window.open(this.href, this.title, 'toolbar=0, status=0, width=548, height=325'); return false" target="_parent"><i class="share-icon"></i></a></span></li>
+          <li><span>Подписаться <a href="https://vk.com/motovskikh_tests" target="_blank">на группу в ВК</a> <span class="note">(ссылки откроются в новом окне)</span></span></li>
+          <li><span>Поддержать нас <a href="https://vk.com/motovskikh_tests?w=app5727453_-140129969" target="_blank">через специально обученную форму</a></span></li>
+          <li><span>Или нажать на кнопку ниже</span></li>
+          <li><span>Или нажать F</span></li>
+        </ul>
+        <div id="mapAttributes"></div>
+        <div class="flexer">
+          <div class="button" id="buttonRespect" data-yos="Взаимно!;Спасибо!;Йоу!;Респект!">Респект!</div>
+        </div>
+        <div class="made-in-russia"><img src="icons/made-in-russia-ru.png"/></div>
+      </div>
+    </div>
+    <div class="slider slidedUp" id="panelGameOver" data-mine=". Мой результат — " data-minetw=". Мой результат%C2%A0%E2%80%94+">
+      <div class="panel">
+        <div class="mp hidden">
+          <h3>Игра окончена!<span class="mu mu-copy"></span></h3>
+          <table class="players"></table>
+          <p><span>Общее время:</span> <span id="mpTotalTime"></span></p>
+          <div class="mpText"><p>Обратная связь приветствуется на почту <a href="mailto:leon@motovskikh.ru">leon@motovskikh.ru</a> или <a href="https://motovskikh.ru/dazer/">на автоответчик</a>.</p></div>
+          <h3>Сменим цвет?</h3>
+          <div class="fractions">
+            <div class="fraction mark tomato"></div>
+            <div class="fraction mark tango"></div>
+            <div class="fraction mark warm"></div>
+            <div class="fraction mark lime"></div>
+            <div class="fraction mark grass"></div>
+            <div class="fraction mark berry"></div>
+            <div class="fraction mark zefir"></div>
+            <div class="fraction mark dazo"></div>
+            <div class="fraction mark mint"></div>
+            <div class="fraction mark cold"></div>
+            <div class="fraction mark wine"></div>
+            <div class="fraction mark violet"></div>
+            <div class="fraction mark nice"></div>
+            <div class="fraction mark clay"></div>
+            <div class="fraction mark spectator"><span class="mu mu-show" title="Наблюдать"></span></div>
+          </div>
+        </div>
+        <div class="sp">
+          <h2 class="resultScore accent blue" id="resultScore"></h2><span class="minimize activeLink" id="minimize" data-html2canvas-ignore="true">Осмотреть тест</span>
+          <h3 class="accent blue" id="resultMessage" data-f="Да ну этот тест!"></h3>
+          <p id="resultCaption" data-ap="Идеальный результат. Даже добавить нечего." data-_f="Вы совсем не знаете " data-_d="Вы плохо знаете " data-_c="Вы более-менее знаете " data-_b="Вы хорошо знаете " data-_a="Вы отлично знаете " data-_fafter="" data-_dafter="" data-_cafter="" data-_bafter="" data-_aafter=""></p>
+        </div>
+        <div class="flexer" data-html2canvas-ignore="true">
+          <div class="button" id="restartButton" data-restart="&lt;span class='mu mu-refresh'&gt;&lt;/span&gt; Еще раз"><span class='mu mu-refresh'></span> Еще раз</div>
+          <div class="mubuttons mp hidden"><span class="share mu mu-cog" title="Настройки"></span><span class="share mu mu-link" title="Скопировать ссылку на комнату"></span><span class="share mu mu-home" title="Покинуть комнату" data-url="/tests/lobby/"></span></div>
+          <div class="nets"><a class="share vk" href="https://vk.com/share.php?description=%d0%9a%d0%b0%d0%ba%20%d1%85%d0%be%d1%80%d0%be%d1%88%d0%be%20%d0%b2%d1%8b%c2%a0%d0%b7%d0%bd%d0%b0%d0%b5%d1%82%d0%b5%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d1%8e%3f&amp;image=https%3a%2f%2fmotovskikh.ru%2fimg%2ftests%2frussia.png&amp;title=%d0%a2%d0%b5%d1%81%d1%82%20%d0%bd%d0%b0%c2%a0%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d0%b5%20%d1%81%d1%83%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%be%d0%b9%20%d0%a4%d0%b5%d0%b4%d0%b5%d1%80%d0%b0%d1%86%d0%b8%d0%b8.&amp;url=https://motovskikh.ru/russia/&amp;noparse=true" onclick="window.open(this.href, this.title, 'toolbar=0, status=0, width=548, height=325'); return false" target="_parent"><i class="share-icon"></i></a><a class="share fb" href="https://www.facebook.com/sharer.php?s=100&amp;p[images][0]=https%3a%2f%2fmotovskikh.ru%2fimg%2ftests%2frussia.png&amp;p[summary]=%d0%a2%d0%b5%d1%81%d1%82%20%d0%bd%d0%b0%c2%a0%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d0%b5%20%d1%81%d1%83%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%be%d0%b9%20%d0%a4%d0%b5%d0%b4%d0%b5%d1%80%d0%b0%d1%86%d0%b8%d0%b8.&amp;p[title]=%d0%9a%d0%b0%d0%ba%20%d1%85%d0%be%d1%80%d0%be%d1%88%d0%be%20%d0%b2%d1%8b%c2%a0%d0%b7%d0%bd%d0%b0%d0%b5%d1%82%d0%b5%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d1%8e%3f&amp;p[url]=https://motovskikh.ru/russia/" onclick="window.open(this.href, this.title, 'toolbar=0, status=0, width=548, height=325'); return false" target="_parent"><i class="share-icon"></i></a><a class="share tg" href="https://telegram.me/share/url?text=%d0%a2%d0%b5%d1%81%d1%82%20%d0%bd%d0%b0%c2%a0%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d0%b5%20%d1%81%d1%83%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%be%d0%b9%20%d0%a4%d0%b5%d0%b4%d0%b5%d1%80%d0%b0%d1%86%d0%b8%d0%b8.&amp;url=https://motovskikh.ru/russia/" onclick="window.open(this.href, this.title, 'toolbar=0, status=0, width=548, height=325'); return false" target="_parent"><i class="share-icon"></i></a><a class="share tw" href="https://twitter.com/share?text=%d0%a2%d0%b5%d1%81%d1%82%20%d0%bd%d0%b0%c2%a0%d0%b7%d0%bd%d0%b0%d0%bd%d0%b8%d0%b5%20%d1%81%d1%83%d0%b1%d1%8a%d0%b5%d0%ba%d1%82%d0%be%d0%b2%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d0%b9%d1%81%d0%ba%d0%be%d0%b9%20%d0%a4%d0%b5%d0%b4%d0%b5%d1%80%d0%b0%d1%86%d0%b8%d0%b8.&amp;url=https://motovskikh.ru/russia/" onclick="window.open(this.href, this.title, 'toolbar=0, status=0, width=548, height=325'); return false" target="_parent"><i class="share-icon"></i></a>
+            <div class="share imageShare"><span class="mubuttons img"><span class="mu mu-image" id="downloadContent" title="Скачать результат как ПНГ-картинку"></span></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="slider slidedUp" id="panelSettings">
+      <div class="panel settings">
+        <div id="difficultyBlock">
+          <h3 class="first">Уровень сложности</h3>
+          <ul>
+            <li>
+              <input id="difficulty-normal" name="difficulty" type="radio" value="normal" checked="checked"/>
+              <label class="radioLabel" for="difficulty-normal">Новичок. Подсказки, заливка найденных объектов.</label>
+            </li>
+            <li>
+              <input id="difficulty-hard" name="difficulty" type="radio" value="hard"/>
+              <label class="radioLabel" for="difficulty-hard">Профессор. Во всплывающих сообщениях не показывается название объекта, правильный ответ не выделяется <span class="purple">фиолетовым.</span></label>
+            </li>
+            <li>
+              <input id="difficulty-extreme" name="difficulty" type="radio" value="extreme"/>
+              <label class="radioLabel" for="difficulty-extreme">Академик. Никакой пощады. Найденные объекты не отмечаются цветом. Подсказок нет.</label>
+            </li>
+            <li class="sp">
+              <input id="difficulty-dzen" name="difficulty" type="radio" value="dzen"/>
+              <label class="radioLabel" for="difficulty-dzen">Соискатель. Вопросов нет, просмотр и изучение карты. Дзен.</label>
+            </li>
+          </ul>
+        </div>
+        <div class="hidden" id="modesBlock">
+          <h3>Хочу учить</h3>
+          <ul>
+            <li>
+              <input id="mode-regions" name="mode" type="radio" value="regions" checked="checked"/>
+              <label class="radioLabel" for="mode-regions">
+                Субъекты
+                
+              </label>
+            </li>
+            <li class="hidden" id="capitals">
+              <input id="mode-capitals" name="mode" type="radio" value="capitals"/>
+              <label class="radioLabel" for="mode-capitals">Столицы</label>
+            </li>
+            <li class="hidden" id="flags">
+              <input id="mode-flags" name="mode" type="radio" value="flags"/>
+              <label class="radioLabel" for="mode-flags">Флаги</label>
+            </li>
+            <li class="hidden" id="arms">
+              <input id="mode-arms" name="mode" type="radio" value="arms"/>
+              <label class="radioLabel" for="mode-arms">Гербы</label>
+            </li>
+            <li class="hidden" id="license-plates">
+              <input id="mode-license-plates" name="mode" type="radio" value="license-plates"/>
+              <label class="radioLabel" for="mode-license-plates">Автомобильные коды</label>
+            </li>
+          </ul>
+        </div>
+        <div class="hidden" id="extraLanguagesBlock">
+          <h3>Названия объектов</h3>
+          <ul>
+            <li>
+              <input id="extraLanguage-ru" name="language" type="radio" value="ru" checked="checked"/>
+              <label class="radioLabel" for="extraLanguage-ru">По-русски</label>
+            </li>
+          </ul>
+        </div>
+        <h3 class="mp hidden">Соревнование</h3>
+        <ul class="mp hidden" id="speedrunBlock">
+          <li>
+            <input id="speedrun-on" name="speedrun" type="radio" value="on" checked="checked"/>
+            <label id="speedrun-on-text" for="speedrun-on">На скорость — одна карта на всех</label>
+          </li>
+          <li>
+            <input id="speedrun-off" name="speedrun" type="radio" value="off"/>
+            <label id="speedrun-off-text" for="speedrun-off">На время — параллельные карты</label>
+          </li>
+        </ul>
+        <h3 class="sp">Модификаторы</h3>
+        <ul class="sp" id="metagamesBlock">
+          <li>
+            <input id="metagame-base" name="metagame" type="radio" value="base"/>
+            <label class="radioLabel" for="metagame-base">Выключены</label><span class="hidden" id="metagame-question">
+              Угадай название
+              </span>
+          </li>
+          <li>
+            <input id="metagame-typing" name="metagame" type="radio" value="typing"/>
+            <label class="radioLabel" for="metagame-typing">Печаталка</label>
+          </li>
+          <li>
+            <input id="metagame-tv" name="metagame" type="radio" value="tv"/>
+            <label class="radioLabel" for="metagame-tv">Телевизор</label>
+          </li>
+        </ul>
+        <h3>Прочее</h3>
+        <ul>
+          <li class="sp" id="boomer">
+            <input id="checkboxTimer" name="timer" type="checkbox" checked="checked"/>
+            <label class="checkboxLabel" for="checkboxTimer">Таймер</label>
+          </li>
+          <li id="zoomer">
+            <input id="checkboxZoom" name="zoom" type="checkbox" checked="checked"/>
+            <label class="checkboxLabel" for="checkboxZoom" title="Масштаб регулируется колесом прокрутки, перемещение — кликом с задержкой">Масштабирование</label>
+          </li>
+          <li>
+            <input id="checkboxSound" name="sound" type="checkbox" checked="checked"/>
+            <label class="checkboxLabel" for="checkboxSound">Звук</label>
+            <select id="soundPackSelect"></select>
+          </li>
+          <li class="mp hidden">
+            <input id="checkboxMissPenalty" name="missPenalty" type="checkbox" checked="checked"/>
+            <label class="checkboxLabel" for="checkboxMissPenalty">Штраф за неправильный ответ</label>
+          </li>
+          <li class="mp hidden">
+            <input id="checkboxReadySetGo" name="readySetGo" type="checkbox"/>
+            <label class="checkboxLabel" for="checkboxReadySetGo">3-2-1</label>
+          </li>
+          <li id="extraModeLink"></li>
+        </ul>
+        <div class="button" id="changeSettingsButton" data-changesettingsreset="Сохранить и начать заново" data-mpchangesettings="Сохранить">Сохранить и начать</div>
+        <div class="captioner"><span class="caption">или </span><span class="small activeLink" id="doNotChangeSettings">оставить как есть</span></div>
+      </div>
+    </div>
+    <div class="slider" id="panelNewGame">
+      <div class="panel">
+        <h1>Как хорошо вы знаете Россию?</h1>
+        <div class="sp">
+          <p class="loadingLine" id="loading"><span>Загрузка...</span><img class="loading" src="img/tests/loading.gif"/></p>
+          <p class="hidden" id="loadingError" data-w404="Не получилось загрузить картинку. Возможно, автор теста удалил её или потерял к ней доступ. Попробуйте обновить страничку или обратиться за помощью &lt;a href='https://t.me/motovskikh_tests_chat'&gt;в наш чат в Телеграме.&lt;/a&gt;">Ошибка. Попробуйте обновить страницу через Ctrl+Shift+R, очистить кеш или воспользоваться другим браузером.</p>
+          <p class="hidden" id="task"><em>Задача:</em> найти все </p>
+          <div class="hidden" id="newGameRules">
+            <p>Найденные с первого раза объекты окрасятся <span class="bold green">в зеленый.</span>
+              Со второго — <span class="bold yellow">в желтый.</span> С третьего — <span class="bold orange">в оранжевый.</span>
+            </p>
+            <p>После трех попыток правильный ответ выделится <span class="bold purple">фиолетовым,</span>
+              а после нажатия окрасится <span class="bold red">в красный цвет.</span>
+            </p>
+            <p>
+              Повторное нажатие уже найденного объекта не засчитается как ошибка,
+              а всего лишь покажет его название.
+            </p>
+            <p>Кнопка <em>«Мне хватит»</em> досрочно завершит тест и покажет результат.</p>
+            <p>И, да, мы используем куки — куда в наше время без них.</p>
+          </div>
+          <p class="yellow" id="newGamePS"></p>
+          <p class="yellow" id="workshopTestAuthor"></p>
+        </div>
+        <div class="mp hidden">
+          <div id="newGameTextMP"></div>
+          <h3>Игроки в комнате</h3>
+          <table class="players ng"></table>
+          <h3 id="mpMyColour">Мой цвет</h3>
+          <div class="fractions">
+            <div class="fraction mark tomato"></div>
+            <div class="fraction mark tango"></div>
+            <div class="fraction mark warm"></div>
+            <div class="fraction mark lime"></div>
+            <div class="fraction mark grass"></div>
+            <div class="fraction mark berry"></div>
+            <div class="fraction mark zefir"></div>
+            <div class="fraction mark dazo"></div>
+            <div class="fraction mark mint"></div>
+            <div class="fraction mark cold"></div>
+            <div class="fraction mark wine"></div>
+            <div class="fraction mark violet"></div>
+            <div class="fraction mark nice"></div>
+            <div class="fraction mark clay"></div>
+            <div class="fraction mark spectator"><span class="mu mu-show" title="Наблюдать"></span></div>
+          </div>
+        </div>
+        <div class="flexer">
+          <button class="button fader fadedOut" id="buttonNewGame" data-newgame="Поехали!" data-lonely="Некого позвать :(" data-waiting="Ждём игроков...">Поехали!</button>
+          <div class="sp quickSettings fader fadedOut" id="buttonSettingsQuick"><span class="mu mu-cog"></span><span>Настройки</span></div>
+          <div class="mubuttons mp hidden"><span class="share mu mu-cog" title="Настройки"></span><span class="share mu mu-link" title="Скопировать ссылку на комнату"></span><span class="share mu mu-home" title="Покинуть комнату" data-url="/tests/lobby/"></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="overflower">
+    <div class="map" id="map" data-description="Тест на знание субъектов Российской Федерации." data-defacto=" (де-факто)"></div>
+  </div>
+</div>
+<div class="readySetGo fader fadedOut mp"></div>
+<div class="hover fader fadedOut" id="hoverAnswer" data-wrong="Нет!,Не-а!,Не тут!,Мимо!,Не здесь!"></div>
+<div class="respect fader fadedOut" id="hoverRespect"><span id="respectGrande"></span></div>
+<div class="bottom">
+  <div class="respect ban fader fadedOut" id="hoverBan" data-ban="Бан!"></div>
+  <div class="mp spectatorsLine fadedOut"><span class="mu mu-show"></span><span id="spectatorsCount"></span></div>
+  <div class="boxies" id="boxies"></div>
+  <div class="info flexer">
+    <div class="spectatorFractions mp fader fadedOut hidden"></div>
+    <div class="timerQuestionDunno">
+      <div class="left sp side">
+        <div class="fader fadedOut timerBlock" id="timerBlock" data-ok=" за " data-tw=" за%C2%A0" data-separator=",">00:00,00</div>
+        <div class="absolutist">
+          <div class="maximize activeLink fader fadedOut" id="maximize">Показать результат</div>
+        </div>
+      </div>
+      <div class="fader fadedOut question" id="question"><span id="whereIs"></span> <span class="accent blue" id="regionName"></span> <span id="whereAfter">?</span></div>
+      <input class="typingInput fader fadedOut" id="typingInput" data-phregions="Название" data-phcapitals="Столица" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" disabled="disabled"/>
+      <div class="right sp side activeLink fader fadedOut" id="dunnoButton" title="Показать правильный ответ [D]" data-dunno="Не знаю" data-skip="Пас" data-dunnot="Показать правильный ответ [D]" data-skipt="Следующий вопрос [D]">Не знаю</div>
+    </div>
+    <div class="flags fader fadedOut flexer">
+      <div class="flagger"><img class="fader flag" id="flag" src=""/></div>
+      <div class="flagger"><img class="fader fadedOut flag" id="flagCover" src=""/></div>
+    </div>
+  </div>
+  <div class="chatBlockSlider mp hidden slidedUp" data-anon="Анонимус " data-giveup="сдаётся!" data-host="Настройки комнаты" data-kicked="Вас выгнали из комнаты D:" data-nick="Меня зовут ..." data-online_false="покидает комнату!" data-online_true="возвращается в комнату!">
+    <div class="chatButton"><span class="activeLink" title="Чат с игроками в комнате [C]">Чат</span><span class="newMessages fader fadedOut"></span></div>
+    <div class="chatSlided slider">
+      <div class="chatBlock"></div>
+      <div class="inputs">
+        <input placeholder="..." disabled="disabled"/><span class="send disabled mu mu-right"></span>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="js/bundle.js"></script>
+</body>
+
+</html>

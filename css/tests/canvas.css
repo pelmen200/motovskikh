@@ -1,0 +1,6 @@
+/*
+    © Leon Motovskikh, 2017–∞
+    leon@motovskikh.ru
+*/
+
+.map{background-origin:content-box;background-position:center;background-repeat:no-repeat;background-size:contain}.region.green{fill:#4ce700;stroke:#38a701}.region.yellow{fill:#e7d900;stroke:#a59a01}.region.orange{fill:#e78200;stroke:#854b00}.region.red{fill:#e70000;stroke:#940000}.region.purple{fill:#6c00e7;stroke:#4a009e}svg image{opacity:0;transition:opacity .2s}svg image.clear{opacity:1}
